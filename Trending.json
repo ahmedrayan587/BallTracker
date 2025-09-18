@@ -1,0 +1,407 @@
+[
+    {
+    "stats": {
+      "Count": "450",
+      "Name": "Mohamed Salah",
+      "Image": "Salah.jpg",
+      "Nationality": "eg EGY",
+      "Position": "FW",
+      "Team": "Liverpool",
+      "Age": "32",
+      "Born": "1992",
+      "Matches": "38",
+      "Starts": "38",
+      "Min": "3371"
+    },
+    "shooting": {
+      "Name": "Mohamed Salah",
+      "Goals": "29",
+      "Shots": "121",
+      "TargetShots": "50",
+      "AverageDistance": "14.5",
+      "FreeKicks": "1",
+      "Penalties": "9",
+      "xG": "25.2"
+    },
+    "passing": {
+      "Name": "Mohamed Salah",
+      "Completed": "59",
+      "Attempted": "100",
+      "Ast": "18",
+      "xAG": "14.2",
+      "KeyPasses": "88",
+      "PenaltyAreaPasses": "93",
+      "PenaltyAreaCrosses": "15",
+      "ProgressivePasses": "144"
+    },
+    "passing_types": {
+      "Name": "Mohamed Salah",
+      "ThroughPasses": "19",
+      "Switches": "3",
+      "Crosses": "79",
+      "ThrowIns": "23"
+    },
+    "defense": {
+      "Name": "Mohamed Salah",
+      "Tackles": "8",
+      "TacklesWon": "11",
+      "Attempted": "17",
+      "Blocks": "12",
+      "Interceptions": "9",
+      "Clearances": "5",
+      "DefensiveErrors": "0"
+    },
+    "possession": {
+      "Name": "Mohamed Salah",
+      "Touches": "1695",
+      "PenaltyAreaTouches": "356",
+      "Attempted": "137",
+      "SuccessfulTakeOns": "58",
+      "Dribbles": "155",
+      "PenaltyAreaDribbles": "127",
+      "MissControls": "116",
+      "LoseBall": "67",
+      "ReceivedProgressivePasses": "488"
+    },
+    "misc": {
+      "Name": "Mohamed Salah",
+      "YellowCard": "1",
+      "RedCard": "0",
+      "SecondYellowCard": "0",
+      "MakeFouls": "25",
+      "RecivedFouls": "39",
+      "Off": "18",
+      "PenaltiesWon": "0",
+      "PenaltiesConceded": "0",
+      "OwnGoals": "0",
+      "Recoveries": "101",
+      "AerialDuelsWon": "9",
+      "AerialDuelsLost": "14",
+      "Won%": "39.1"
+    }
+  },
+  {
+    "stats": {
+      "Count": "207",
+      "Name": "Harry Kane",
+      "Image": "Kane.jpg",
+      "Nationality": "eng ENG",
+      "Position": "FW",
+      "Team": "Bayern Munich",
+      "Age": "31",
+      "Born": "1993",
+      "Matches": "31",
+      "Starts": "28",
+      "Min": "2381"
+    },
+    "shooting": {
+      "Name": "Harry Kane",
+      "Goals": "26",
+      "Shots": "105",
+      "TargetShots": "45",
+      "AverageDistance": "16.3",
+      "FreeKicks": "6",
+      "Penalties": "9",
+      "xG": "20.3"
+    },
+    "passing": {
+      "Name": "Harry Kane",
+      "Completed": "59",
+      "Attempted": "83",
+      "Ast": "9",
+      "xAG": "5.3",
+      "KeyPasses": "35",
+      "PenaltyAreaPasses": "36",
+      "PenaltyAreaCrosses": "2",
+      "ProgressivePasses": "97"
+    },
+    "passing_types": {
+      "Name": "Harry Kane",
+      "ThroughPasses": "17",
+      "Switches": "14",
+      "Crosses": "13",
+      "ThrowIns": "9"
+    },
+    "defense": {
+      "Name": "Harry Kane",
+      "Tackles": "2",
+      "TacklesWon": "11",
+      "Attempted": "6",
+      "Blocks": "16",
+      "Interceptions": "2",
+      "Clearances": "16",
+      "DefensiveErrors": "0"
+    },
+    "possession": {
+      "Name": "Harry Kane",
+      "Touches": "917",
+      "PenaltyAreaTouches": "162",
+      "Attempted": "53",
+      "SuccessfulTakeOns": "23",
+      "Dribbles": "29",
+      "PenaltyAreaDribbles": "21",
+      "MissControls": "41",
+      "LoseBall": "22",
+      "ReceivedProgressivePasses": "143"
+    },
+    "misc": {
+      "Name": "Harry Kane",
+      "YellowCard": "5",
+      "RedCard": "0",
+      "SecondYellowCard": "0",
+      "MakeFouls": "9",
+      "RecivedFouls": "21",
+      "Offsides": "16",
+      "PenaltiesWon": "2",
+      "PenaltiesConceded": "0",
+      "OwnGoals": "0",
+      "Recoveries": "61",
+      "AerialDuelsWon": "29",
+      "AerialDuelsLost": "20",
+      "Won%": "59.2"
+    }
+  },
+  {
+    "stats": {
+      "Count": "360",
+      "Name": "Kylian Mbappé",
+      "Image": "Mbappe.jpg",
+      "Nationality": "fr FRA",
+      "Position": "FW",
+      "Team": "Real Madrid",
+      "Age": "25",
+      "Born": "1998",
+      "Matches": "34",
+      "Starts": "34",
+      "Min": "2907"
+    },
+    "shooting": {
+      "Name": "Kylian Mbappé",
+      "Goals": "31",
+      "Shots": "152",
+      "TargetShots": "75",
+      "AverageDistance": "17.3",
+      "FreeKicks": "3",
+      "Penalties": "7",
+      "xG": "25.9"
+    },
+    "passing": {
+      "Name": "Kylian Mbappé",
+      "Completed": "62",
+      "Attempted": "78",
+      "Ast": "3",
+      "xAG": "7.7",
+      "KeyPasses": "51",
+      "PenaltyAreaPasses": "52",
+      "PenaltyAreaCrosses": "3",
+      "ProgressivePasses": "140"
+    },
+    "passing_types": {
+      "Name": "Kylian Mbappé",
+      "ThroughPasses": "6",
+      "Switches": "19",
+      "Crosses": "35",
+      "ThrowIns": "11"
+    },
+    "defense": {
+      "Name": "Kylian Mbappé",
+      "Tackles": "1",
+      "TacklesWon": "5",
+      "Attempted": "5",
+      "Blocks": "3",
+      "Interceptions": "1",
+      "Clearances": "1",
+      "DefensiveErrors": "1"
+    },
+    "possession": {
+      "Name": "Kylian Mbappé",
+      "Touches": "1572",
+      "PenaltyAreaTouches": "320",
+      "Attempted": "187",
+      "SuccessfulTakeOns": "83",
+      "Dribbles": "150",
+      "PenaltyAreaDribbles": "96",
+      "MissControls": "84",
+      "LoseBall": "49",
+      "ReceivedProgressivePasses": "386"
+    },
+    "misc": {
+      "Name": "Kylian Mbappé",
+      "YellowCard": "3",
+      "RedCard": "1",
+      "SecondYellowCard": "0",
+      "MakeFouls": "25",
+      "RecivedFouls": "40",
+      "Off": "44",
+      "PenaltiesWon": "3",
+      "PenaltiesConceded": "0",
+      "OwnGoals": "0",
+      "Recoveries": "36",
+      "AerialDuelsWon": "4",
+      "AerialDuelsLost": "6",
+      "Won%": "40.0"
+    }
+  },
+  {
+    "stats": {
+      "Count": "306",
+      "Name": "Robert Lewandowski",
+      "Image": "Lewandowski.jpg",
+      "Nationality": "pl POL",
+      "Position": "FW",
+      "Team": "Barcelona",
+      "Age": "35",
+      "Born": "1988",
+      "Matches": "34",
+      "Starts": "32",
+      "Min": "2667"
+    },
+    "shooting": {
+      "Name": "Robert Lewandowski",
+      "Goals": "27",
+      "Shots": "111",
+      "TargetShots": "45",
+      "AverageDistance": "13.2",
+      "FreeKicks": "5",
+      "Penalties": "3",
+      "xG": "27.1"
+    },
+    "passing": {
+      "Name": "Robert Lewandowski",
+      "Completed": "13",
+      "Attempted": "27",
+      "Ast": "2",
+      "xAG": "2.3",
+      "KeyPasses": "19",
+      "PenaltyAreaPasses": "9",
+      "PenaltyAreaCrosses": "0",
+      "ProgressivePasses": "48"
+    },
+    "passing_types": {
+      "Name": "Robert Lewandowski",
+      "ThroughPasses": "3",
+      "Switches": "6",
+      "Crosses": "5",
+      "ThrowIns": "0"
+    },
+    "defense": {
+      "Name": "Robert Lewandowski",
+      "Tackles": "5",
+      "TacklesWon": "5",
+      "Attempted": "11",
+      "Blocks": "14",
+      "Interceptions": "3",
+      "Clearances": "26",
+      "DefensiveErrors": "0"
+    },
+    "possession": {
+      "Name": "Robert Lewandowski",
+      "Touches": "841",
+      "PenaltyAreaTouches": "179",
+      "Attempted": "35",
+      "SuccessfulTakeOns": "20",
+      "Dribbles": "27",
+      "PenaltyAreaDribbles": "16",
+      "MissControls": "75",
+      "LoseBall": "45",
+      "ReceivedProgressivePasses": "164"
+    },
+    "misc": {
+      "Name": "Robert Lewandowski",
+      "YellowCard": "1",
+      "RedCard": "0",
+      "SecondYellowCard": "0",
+      "MakeFouls": "30",
+      "RecivedFouls": "39",
+      "Off": "17",
+      "PenaltiesWon": "0",
+      "PenaltiesConceded": "0",
+      "OwnGoals": "0",
+      "Recoveries": "45",
+      "AerialDuelsWon": "37",
+      "AerialDuelsLost": "39",
+      "Won%": "48.7"
+    }
+  },
+  {
+    "stats": {
+      "Count": "465",
+      "Name": "Raphinha",
+      "Image": "Raphinha.jpg",
+      "Nationality": "br BRA",
+      "Position": "FW,MF",
+      "Team": "Barcelona",
+      "Age": "27",
+      "Born": "1996",
+      "Matches": "36",
+      "Starts": "32",
+      "Min": "2839"
+    },
+    "shooting": {
+      "Name": "Raphinha",
+      "Goals": "18",
+      "Shots": "112",
+      "TargetShots": "40",
+      "AverageDistance": "19.1",
+      "FreeKicks": "18",
+      "Penalties": "2",
+      "xG": "19.2"
+    },
+    "passing": {
+      "Name": "Raphinha",
+      "Completed": "113",
+      "Attempted": "249",
+      "Ast": "9",
+      "xAG": "12.7",
+      "KeyPasses": "91",
+      "PenaltyAreaPasses": "67",
+      "PenaltyAreaCrosses": "18",
+      "ProgressivePasses": "135"
+    },
+    "passing_types": {
+      "Name": "Raphinha",
+      "ThroughPasses": "11",
+      "Switches": "15",
+      "Crosses": "215",
+      "ThrowIns": "19"
+    },
+    "defense": {
+      "Name": "Raphinha",
+      "Tackles": "19",
+      "TacklesWon": "22",
+      "Attempted": "39",
+      "Blocks": "29",
+      "Interceptions": "11",
+      "Clearances": "26",
+      "DefensiveErrors": "0"
+    },
+    "possession": {
+      "Name": "Raphinha",
+      "Touches": "1863",
+      "PenaltyAreaTouches": "183",
+      "Attempted": "103",
+      "SuccessfulTakeOns": "52",
+      "Dribbles": "94",
+      "PenaltyAreaDribbles": "46",
+      "MissControls": "53",
+      "LoseBall": "29",
+      "ReceivedProgressivePasses": "349"
+    },
+    "misc": {
+      "Name": "Raphinha",
+      "YellowCard": "4",
+      "RedCard": "0",
+      "SecondYellowCard": "0",
+      "MakeFouls": "11",
+      "RecivedFouls": "37",
+      "Off": "10",
+      "PenaltiesWon": "2",
+      "PenaltiesConceded": "0",
+      "OwnGoals": "0",
+      "Recoveries": "94",
+      "AerialDuelsWon": "9",
+      "AerialDuelsLost": "6",
+      "Won%": "60.0"
+    }
+  }
+]
